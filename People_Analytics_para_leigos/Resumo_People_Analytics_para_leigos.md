@@ -1,0 +1,345 @@
+# People Analytics Para Leigos
+
+## Resumo principal
+
+*People Analytics Para Leigos*, de Mike West, apresenta uma metodologia prática para usar dados e análises na gestão de pessoas. A proposta central é ligar decisões sobre aquisição, ativação e permanência de talentos aos resultados comerciais, sem separar o objetivo da empresa da qualidade da experiência dos funcionários.
+
+O livro defende que dados de RH só se tornam úteis quando começam por um problema concreto, uma decisão a tomar ou um resultado que precisa melhorar. Relatórios, sistemas, segmentações e métodos estatísticos são instrumentos: o valor aparece quando ajudam a produzir percepções, justificar investimentos e orientar ações.
+
+Para o autor, uma boa prática de People Analytics combina **problema de negócio, dados confiáveis, método adequado, colaboração com a liderança, comunicação clara e acompanhamento dos resultados**.
+
+## Estrutura do livro
+
+### Introdução
+
+- People Analytics usa dados sobre pessoas no trabalho para melhorar decisões de gestão e resultados do negócio.
+- A área não deve ser definida apenas como um conjunto de ferramentas, painéis ou modelos estatísticos.
+- O objetivo é atrair, ativar e reter pessoas talentosas, além de aprender continuamente com dados.
+- O método deve servir tanto à melhoria da eficiência operacional quanto à descoberta de novas percepções.
+- Os capítulos exploram um percurso que vai do problema comercial até métricas, segmentação, planejamento estratégico, valor econômico e ativação do funcionário.
+
+---
+
+### Parte 1 - Introdução à metodologia People Analytics
+
+#### Capítulo 1 - Apresentação do People Analytics
+
+O People Analytics é o uso sistemático de dados para:
+
+- Diagnosticar problemas relacionados a pessoas.
+- Criar novas percepções sobre trabalhadores, cargos, equipes e organizações.
+- Resolver problemas reais de gestão.
+- Avaliar soluções e promover melhoria contínua.
+
+O capítulo apresenta três níveis de uso.
+
+**1. Produzir novas percepções**
+
+Dados podem ajudar a responder a perguntas que ainda não têm uma explicação clara. Isso inclui a conexão entre experiências dos funcionários, práticas de gestão e resultados da empresa.
+
+**2. Resolver problemas**
+
+A análise pode identificar padrões associados ao abandono, recrutamento, desempenho ou custos. O exemplo do hospital infantil mostra que compreender o perfil dos candidatos permitiu reduzir a saída de enfermeiros no primeiro ano e seus custos associados.
+
+**3. Avaliar soluções e planejar melhorias**
+
+Um projeto pode usar experimentos para comparar uma solução com uma situação de referência. No exemplo da cadeia de petshops, a comparação entre lojas com e sem novos serviços ajudou a medir o efeito sobre vendas, visitas dos clientes e eficiência da equipe.
+
+O People Analytics reúne perspectivas de RH, estatística, ciência comportamental, sistemas e estratégia. Profissionais eficazes precisam traduzir dados em decisões compreensíveis para executivos e gestores.
+
+---
+
+#### Capítulo 2 - Justificando um caso comercial para o People Analytics
+
+O ponto de partida não é a ferramenta ou a quantidade de dados disponíveis, mas um problema claro.
+
+O caso comercial deve explicar:
+
+- Qual problema será resolvido.
+- Qual necessidade ou objetivo da liderança será atendido.
+- Qual conflito comercial será enfrentado.
+- Qual será a consequência positiva da mudança.
+- Qual será o risco ou custo de não agir.
+
+O modelo **Antecedentes, Comportamentos e Consequências (ACC)** ajuda a organizar a influência:
+
+- **Antecedentes:** experiências, preocupações, fatos ou evidências que chamam atenção.
+- **Comportamentos:** mudanças de decisão, investimento, processos ou coleta de dados necessárias.
+- **Consequências:** benefícios que a pessoa ou a empresa espera alcançar.
+
+As consequências são a principal motivação para patrocinadores aprovar uma iniciativa. Portanto, o argumento deve ser adaptado ao tomador de decisão e à linguagem de seu negócio.
+
+O capítulo recomenda retirar as “camadas da cebola” do problema:
+
+1. Começar pelo sintoma comercial.
+2. Perguntar por que ele ocorre várias vezes.
+3. Conectar o resultado a comportamentos e práticas de gestão.
+4. Identificar evidências mensuráveis.
+5. Definir onde, quando e em quais segmentos o problema aparece.
+
+Possíveis pontos de entrada incluem:
+
+- Perda de candidatos em relação aos concorrentes.
+- Abandono voluntário por segmento.
+- Engajamento baixo em determinadas equipes.
+- Intenção de deixar a empresa.
+- Baixa recomendação da organização como empregadora.
+
+O argumento pode ser baseado em ganho, ganho competitivo, segurança, redução de custo, economia de tempo ou medo de perda. Ele se torna mais forte quando combina dados relevantes com linguagem comercial e compreensão das motivações dos envolvidos.
+
+---
+
+#### Capítulo 3 - Comparando as abordagens do People Analytics
+
+Cada projeto deve decidir primeiro qual resultado busca.
+
+**Eficiência ou visão**
+
+- **Eficiência:** automatizar relatórios recorrentes, padronizar métricas e reduzir trabalho manual.
+- **Visão:** investigar um problema específico e descobrir explicações ou respostas novas.
+
+Os dois objetivos são importantes, mas não devem ser confundidos em um mesmo projeto. Um projeto orientado à eficiência prioriza arquitetura de dados e sistemas; um projeto orientado à visão prioriza o problema, as hipóteses e o fluxo de análise.
+
+Um bom ambiente permite tanto a produção recorrente de dados quanto a investigação, mas a automação não precisa preceder todas as descobertas de valor. É possível obter percepções úteis antes de construir uma arquitetura completa.
+
+**Cascata ou ágil**
+
+- **Cascata:** adequada quando requisitos são conhecidos, estáveis e soluções já estão bem definidas.
+- **Ágil:** adequada quando o problema é incerto e exige experimentação, aprendizagem e ajustes sucessivos.
+
+A abordagem ágil divide o trabalho em ciclos menores, libera resultados parcialmente concluídos e revisa a direção com base no que foi aprendido. É especialmente útil em projetos de pesquisa e análise, nos quais as perguntas reais podem mudar após a inspeção dos dados.
+
+**Centralizada ou distribuída**
+
+- **Modelo centralizado:** oferece especialização, consistência e visão da empresa inteira, mas pode ficar desconectado das necessidades de cada área.
+- **Modelo distribuído:** aproxima a análise de quem conhece o problema e toma decisões, mas pode gerar redundância e depender de habilidades nem sempre disponíveis.
+
+Os modelos híbridos são recomendados: uma equipe central estabelece padrões e métodos, enquanto profissionais distribuídos usam a análise nos problemas cotidianos.
+
+Práticas usadas por outras empresas podem servir como referência, mas não são automaticamente aplicáveis. O objetivo não é copiar “melhores práticas”, mas adaptar a abordagem aos objetivos, recursos e cultura da organização.
+
+---
+
+### Parte 2 - Elevando a perspectiva
+
+#### Capítulo 4 - Segmentando para ter perspectiva
+
+Um segmento é um grupo de pessoas que compartilha características comuns. Segmentos podem ser formados por cargo, divisão, local, gestor, nível hierárquico, gênero, idade, formação, estabilidade ou muitas outras dimensões.
+
+A segmentação permite sair da média geral da organização e observar padrões que podem ficar ocultos em dados agregados.
+
+Dados úteis podem vir de vários tipos de fontes:
+
+- Sistemas de ERP e HRIS.
+- Sistemas de candidatos e recrutamento.
+- Pesquisas.
+- Planilhas e registros operacionais.
+- Metadados de reuniões, e-mails ou sistemas corporativos.
+- Dados externos sobre mercado e concorrentes.
+
+Antes de segmentar, é necessário definir o problema e as perguntas. Dados não devem determinar automaticamente o foco; o foco deve determinar quais dados coletar e transformar em segmentos.
+
+O capítulo demonstra a tabela cruzada como recurso de análise. Por exemplo, ao relacionar divisão e probabilidade de recomendar a empresa, pode-se observar que os percentuais diferem entre Vendas, Engenharia e Operações.
+
+A segmentação exige cuidado com:
+
+- Definições padronizadas de cargos e unidades.
+- A hierarquia organizacional utilizada.
+- Distinção entre dados de linha, coluna e total geral.
+- Comparabilidade dos grupos.
+- Escolha da porcentagem adequada: linha, coluna ou total.
+- Privacidade e tamanho mínimo dos segmentos.
+- Interpretação de associações sem presumir causalidade.
+
+Boas práticas incluem abordar uma tarefa por vez, manter hipóteses claras, permanecer aberto a novas perguntas e expandir a análise para dados de diferentes fontes.
+
+---
+
+#### Capítulo 5 - Descobrindo uma visão útil nas diferenças
+
+Ter muitos dados não garante ter uma visão útil. O principal problema pode ser um foco impreciso.
+
+Estratégia é uma escolha deliberada de ações que cria vantagem ou reduz a chance de fracasso frente aos concorrentes. Ela exige prioridades e diferenciação. A segmentação ganha valor quando ajuda a medir diferenças relacionadas à capacidade de competir.
+
+Uma organização pode diferenciar-se por fatores como:
+
+- Marca empregadora.
+- Habilidades ou conhecimentos específicos.
+- Localização.
+- Experiência do cliente.
+- Liderança.
+- Estrutura organizacional.
+- Processos de trabalho.
+- Qualidade e velocidade de execução.
+
+O RH deve criar uma ligação explícita entre pessoas, atividades e estratégia. Se a empresa deseja, por exemplo, ser líder em inovação, deve transformar essa exigência estratégica em características mensuráveis de talentos, liderança, equipes e processos.
+
+O capítulo apresenta uma estrutura baseada em três grupos de capacidade:
+
+1. **Geradores de valor do cliente:** pessoas e práticas que criam o produto, o serviço ou a relação que diferencia a empresa.
+2. **Habilidades e recursos necessários:** capacidades únicas que sustentam essa diferenciação.
+3. **Estruturas e processos:** trabalho, liderança, sistemas e políticas usados para mobilizar essas habilidades.
+
+Uma rubrica de competências pode ser usada para conectar resultados de cargo, comportamentos observáveis e resultados comerciais. Isso ajuda a responder perguntas como:
+
+- Quais capacidades são críticas para a estratégia?
+- Onde existe escassez ou excesso de capacidade?
+- Que comportamento gera ou destrói valor?
+- Como medir o progresso sem depender de opiniões vagas?
+
+A segmentação derivada da estratégia permite diferenciar grupos por atributos relevantes para o negócio, não apenas pelas categorias mais fáceis de encontrar nos sistemas.
+
+---
+
+#### Capítulo 6 - Estimando o valor do tempo de empresa
+
+O **Valor do Tempo de Empresa do Funcionário (ELV)** é uma adaptação do Valor do Tempo de Vida do Cliente (CLV) para o contexto de pessoas.
+
+O conceito transforma a relação entre funcionário e empresa em uma perspectiva de longo prazo. Ele ajuda a avaliar quanto valor pode ser produzido por um segmento de trabalhadores e evita decisões baseadas apenas em custos imediatos de contratação ou remuneração.
+
+Os três fatores principais, chamados de **três As**, são:
+
+- **Atração:** conseguir talentos para a empresa.
+- **Ativação:** elevar esses talentos a um nível adequado de produtividade.
+- **Abandono:** manter pessoas de alto valor e deixar que os demais se afastem quando necessário.
+
+O método simples para estimar o ELV usa quatro etapas:
+
+1. Estimar o ROI do capital humano (HCROI).
+2. Estimar o custo médio anual de remuneração por segmento.
+3. Estimar a estabilidade média do tempo de empresa por segmento.
+4. Multiplicar os três componentes.
+
+Fórmula principal:
+
+> ELV médio do segmento = HCROI × custo anual × estabilidade média do tempo de empresa
+
+O HCROI pode ser calculado como:
+
+> (Lucro operacional ÷ número médio de funcionários) ÷ (custo do funcionário ÷ número médio de funcionários)
+
+Uma estimativa alternativa considera receita, custos totais e custos de remuneração e benefícios:
+
+> (Receita − (Custos totais − (Remuneração regular + Benefícios))) ÷ (Remuneração regular + Benefícios)
+
+Exemplo: um HCROI de 1,5, remuneração anual de US$110 mil e estabilidade média de quatro anos produzem um ELV estimado de US$660 mil por funcionário.
+
+A estabilidade média não deve ser calculada apenas pela duração atual dos funcionários ativos, pois muitos ainda estão trabalhando. O cálculo deve usar uma amostra representativa de pessoas que deixaram a empresa e suas estabilidades no momento da saída.
+
+O ELV não é uma medida contábil rigorosa. Ele é uma ferramenta de priorização relativa. Permite comparar segmentos, testar cenários e decidir onde investigar ou investir. Também deixa claro que adquirir ou reter talentos raros pode exigir mais recursos, mas pode produzir mais valor.
+
+---
+
+#### Capítulo 7 - Ativando o valor
+
+A atração e a retenção não são suficientes. Uma pessoa pode entrar na empresa e ainda não produzir o valor esperado se estiver sem recursos, sem alinhamento, sem motivação ou sem capacidade.
+
+O capítulo chama esse estado de **ativação**: o funcionário está efetivamente ligado às condições necessárias para produzir valor.
+
+As combinações dos três As mostram por que é preciso observar o sistema inteiro:
+
+- Atrair e ativar, mas não reter: a empresa gasta energia em um ciclo de substituição.
+- Ativar e reter, mas não atrair: o desempenho atual pode ser mantido, mas a organização perde capacidade competitiva.
+- Atrair e reter, mas não ativar: a empresa paga por talentos sem obter seu potencial máximo.
+
+O modelo proposto de ativação reduz o diagnóstico a quatro condições mínimas:
+
+1. **Capacidade:** conhecimento, habilidades e talentos necessários.
+2. **Alinhamento:** clareza sobre objetivos, expectativas e prioridades.
+3. **Motivação:** vontade de realizar as ações e buscar melhores resultados.
+4. **Suporte:** ferramentas, recursos, colegas, liderança e condições necessárias para executar.
+
+O autor chama o modelo de **CAMS**: **Capability, Alignment, Motivation and Support**.
+
+Se uma das quatro condições estiver ausente, o desempenho pode ficar comprometido:
+
+- Sem capacidade, o funcionário não consegue executar o trabalho.
+- Sem alinhamento, não sabe claramente o que deve produzir.
+- Sem motivação, pode executar apenas o mínimo ou não se envolver.
+- Sem suporte, encontra obstáculos práticos ou contraditórios.
+
+**Pesquisa CAMS**
+
+Uma pesquisa curta de oito itens pode medir os quatro fatores em escala de 0 a 10:
+
+- Dois itens de alinhamento.
+- Dois itens de capacidade.
+- Dois itens de motivação.
+- Dois itens de suporte.
+
+Cada categoria contém uma pergunta sobre equipe e outra sobre o indivíduo.
+
+O cálculo básico do **Índice CAMS** soma as oito respostas:
+
+> Índice CAMS = soma das oito respostas, variando de 0 a 80
+
+O **Líquido Ativo** distingue:
+
+- **Ativo:** índice CAMS igual ou superior a 70.
+- **Em risco:** índice CAMS inferior a 60.
+
+A **Porcentagem do Líquido Ativo** é:
+
+> Porcentagem do Líquido Ativo = (número ativo − número em risco) ÷ efetivo total
+
+Os resultados devem ser analisados por segmentos e acompanhados ao longo do tempo. O índice geral permite avaliar a situação, mas as quatro subcategorias mostram onde agir.
+
+A pesquisa deve ser administrada com confidencialidade. A recomendação do livro é usar um agente externo ou processo que proteja respostas individuais e reporte apenas dados agregados em segmentos suficientemente grandes.
+
+**Valor do Líquido Ativo (NAV)**
+
+O Valor do Líquido Ativo combina ativação e ELV:
+
+> NAV do segmento = Porcentagem do Líquido Ativo do segmento × ELV do segmento
+
+O NAV representa uma estimativa do valor ativado disponível em determinado segmento, descontando a parcela das pessoas que não estão plenamente ativas.
+
+Ao multiplicar o ELV pela porcentagem ativa, é possível comparar a oportunidade relativa entre áreas da empresa. O objetivo não é fazer uma contabilidade financeira perfeita, mas priorizar grupos e ações com maior potencial de impacto.
+
+O CAMS pode ser usado para:
+
+- Conseguir alinhamento dos líderes em torno de objetivos comerciais.
+- Diagnosticar problemas em uma organização ou segmento.
+- Apoiar gestores na remoção de obstáculos.
+- Medir a eficácia de mudanças.
+- Correlacionar ativação com desempenho e resultados comerciais.
+- Priorizar esforços com base no valor econômico relativo.
+
+O modelo também impede que o RH comece por uma lista aleatória de iniciativas, como benefícios, atividades culturais ou treinamentos. Primeiro é necessário verificar qual das quatro condições está bloqueando o desempenho.
+
+---
+
+## Princípios-chave
+
+1. **Comece pelo problema, não pela ferramenta.**
+2. **Conecte decisões sobre pessoas aos resultados comerciais.**
+3. **Construa um caso comercial adaptado à liderança que decide.**
+4. **Separe projetos orientados à eficiência de projetos orientados à visão.**
+5. **Use método em cascata para problemas conhecidos e ágil para problemas incertos.**
+6. **Combine especialização centralizada com proximidade distribuída.**
+7. **Segmentar é observar diferenças relevantes sem esconder o todo.**
+8. **Use a estratégia para escolher quais dados e capacidades realmente importam.**
+9. **Considere o valor de longo prazo dos funcionários, não apenas o custo imediato.**
+10. **Atrair e reter pessoas não basta: é preciso ativar seu desempenho.**
+11. **Diagnostique capacidade, alinhamento, motivação e suporte antes de recomendar ações.**
+12. **Proteja a confidencialidade e a confiança no uso de dados de pessoas.**
+13. **Use métricas como instrumentos de decisão e acompanhamento, não como verdade absoluta.**
+
+## Conclusão
+
+Até o capítulo 7, *People Analytics Para Leigos* constrói uma progressão prática:
+
+**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → ativação do desempenho**
+
+A metodologia não busca simplesmente medir mais. Busca tornar o RH mais específico, baseado em evidências e conectado às prioridades da empresa.
+
+O maior diferencial não está em ter um painel mais sofisticado, mas em saber:
+
+- Qual problema precisa ser resolvido.
+- Quem precisa decidir.
+- Quais dados permitem observar o problema.
+- Qual segmento requer atenção.
+- Qual ação pode mudar o resultado.
+- Como medir se a ação produziu valor.
+
+Em síntese: **People Analytics começa com uma decisão importante sobre pessoas e termina em ações fundamentadas em dados que aumentam o desempenho da organização e a qualidade das escolhas de gestão.**

@@ -16,7 +16,7 @@ Para o autor, uma boa prática de People Analytics combina **problema de negóci
 - A área não deve ser definida apenas como um conjunto de ferramentas, painéis ou modelos estatísticos.
 - O objetivo é atrair, ativar e reter pessoas talentosas, além de aprender continuamente com dados.
 - O método deve servir tanto à melhoria da eficiência operacional quanto à descoberta de novas percepções.
-- Os capítulos exploram um percurso que vai do problema comercial até métricas, segmentação, planejamento estratégico, valor econômico e ativação do funcionário.
+- Até o capítulo 10, o livro percorre desde o problema comercial até a segmentação, o valor do funcionário, a jornada, o recrutamento e os modelos de ativação.
 
 ---
 
@@ -309,6 +309,84 @@ O modelo também impede que o RH comece por uma lista aleatória de iniciativas,
 
 ---
 
+### Parte 3 - Quantificando a jornada do funcionário
+
+#### Capítulo 8 - Mapeando a jornada do funcionário
+
+O capítulo amplia a estrutura dos três As — atração, ativação e abandono — para acompanhar a experiência da pessoa em toda a relação com a empresa: desde o primeiro contato como candidata até a saída.
+
+O **mapa da jornada do funcionário** organiza:
+
+- Os estágios pelos quais candidatos e funcionários passam.
+- Os pontos de contato com a empresa em cada estágio.
+- As necessidades, percepções e perguntas das pessoas.
+- As métricas e pesquisas que permitem acompanhar a experiência.
+- Os problemas e oportunidades encontrados e quem ficará responsável por agir.
+
+O mapa pode incluir etapas de recrutamento, oferta e contratação, integração, primeiros 30, 90 e 180 dias, marcos posteriores e desligamento. Deve ser adaptado aos cargos e segmentos analisados, pois a jornada não é necessariamente igual para todos.
+
+Para construí-lo, o autor recomenda escolher um grupo de trabalho, definir os estágios e pontos de contato, coletar dados quantitativos e qualitativos, diagnosticar oportunidades, designar responsáveis e monitorar os efeitos das ações. Observação do trabalho, entrevistas, pesquisas e dados de sistemas de RH e recrutamento ajudam a representar a realidade, em vez de depender de suposições.
+
+Essa visão completa também evidencia incentivos que podem entrar em conflito. Por exemplo, medir recrutadores apenas pela rapidez das contratações pode deixar de lado a qualidade e a experiência dos candidatos; gestores que não apoiam a mobilidade interna podem contribuir para que funcionários saiam da empresa.
+
+O mapa deve ser simples o bastante para orientar decisões, mas permitir detalhes por segmento. Não basta documentar a jornada: é preciso transformar os achados em ações e acompanhar se elas melhoraram a experiência e o valor gerado.
+
+---
+
+#### Capítulo 9 - Atração: quantificando a fase de aquisição de talentos
+
+A aquisição de talentos é um processo de produção que pode ser analisado como um funil: candidatos passam por etapas até chegarem às ofertas aceitas e às contratações. O objetivo não é maximizar a atividade ou o número bruto de admissões, mas atender às necessidades de pessoas da empresa com qualidade e eficiência.
+
+O volume deve ser avaliado em relação ao plano de efetivo. Entre as medidas básicas estão efetivo inicial, final e médio, admissões, taxa de admissão, crescimento do efetivo e realização do plano. As definições de quem conta como funcionário e quais datas ou segmentos entram nos cálculos precisam ser consistentes.
+
+As métricas do funil mostram o movimento entre etapas, como candidaturas, entrevistas, ofertas e ofertas aceitas. Taxas de passagem e de produção ajudam a identificar onde há perdas ou esforço excessivo. Esses dados também permitem estimar os recursos necessários para atingir uma meta de contratação.
+
+O capítulo recomenda observar várias dimensões em conjunto:
+
+- **Eficiência:** atividades e recursos por contratação, como entrevistas ou contatos necessários.
+- **Velocidade:** tempo para preencher a vaga e tempo entre a candidatura e o início no trabalho.
+- **Custo:** despesas internas e externas do recrutamento.
+- **Qualidade:** desempenho observado depois da contratação.
+- **Experiência:** percepção de candidatos e gestores ao longo do processo.
+
+Tempo, custo e volume precisam de contexto. Uma contratação mais lenta ou cara não é automaticamente ruim se envolve uma função difícil de preencher ou resulta em talento de maior valor. O **ROI de contratação**, que relaciona o ELV das contratações aos custos de aquisição de talentos, complementa o custo por contratação ao considerar o valor esperado, não apenas a despesa.
+
+Para avaliar a qualidade, é necessário definir critérios de sucesso ligados ao desempenho no trabalho e acompanhar muitas contratações ao longo do tempo. A **técnica de incidentes críticos** reúne exemplos concretos de desempenho eficaz e ineficaz; esses exemplos podem ser organizados em escalas de classificação ancoradas em comportamentos (**BARS**). As avaliações devem ser testadas e comparadas com o desempenho real, para melhorar os critérios de seleção e evitar medir características que não ajudam a prever resultados relevantes.
+
+---
+
+#### Capítulo 10 - Ativação: identificando os ACCs de um trabalhador produtivo
+
+As pessoas não são máquinas: estar presente ou ter sido contratado não garante produtividade. A análise da ativação procura entender quais condições influenciam comportamentos e resultados. Como o comportamento humano é probabilístico, os modelos ajudam a estimar padrões e orientar decisões, mas não garantem o que um indivíduo fará.
+
+O capítulo detalha o modelo **ACC — Antecedentes, Comportamentos e Consequências**:
+
+- **Antecedentes:** condições, políticas, recursos e experiências que precedem ou influenciam uma ação.
+- **Comportamentos:** ações observáveis de uma pessoa ou equipe.
+- **Consequências:** resultados que seguem essas ações, tanto para as pessoas quanto para a organização.
+
+O modelo transforma uma explicação vaga em uma hipótese que pode ser medida e testada. Por exemplo, em vez de atribuir um atendimento ruim apenas à atitude de um funcionário, a análise pode considerar treinamento, equipe disponível, autonomia, políticas e incentivos, além dos efeitos sobre clientes e colegas.
+
+O CAMS do capítulo 7 pode ser usado como conjunto de antecedentes que afetam comportamentos e resultados: capacidade, alinhamento, motivação e suporte. Pesquisas e outros dados ajudam a investigar quais condições estão associadas ao desempenho. O diagnóstico deve orientar a solução específica: uma lacuna de capacidade pede uma resposta diferente de falta de clareza, motivação ou suporte.
+
+**Modelos como ferramentas de pensamento**
+
+O autor distingue modelos comerciais, científicos, matemático-estatísticos, de dados e de sistemas. Cada um representa uma parte diferente do problema: como a empresa cria valor, como as pessoas contribuem, quais relações serão testadas, quais dados são necessários e como esses dados serão organizados e processados.
+
+Um modelo é uma simplificação, não uma reprodução perfeita da realidade. Deve ser desenvolvido e validado para o contexto específico da empresa; uma relação encontrada em um negócio não é automaticamente válida em outro.
+
+O fluxo chamado de **People Analytics enxuto** começa pelo modelo comercial da empresa, formula uma explicação testável sobre como as pessoas contribuem para ele, coleta os dados necessários, desenvolve e testa um modelo estatístico e só então sistematiza a coleta e os relatórios para uso contínuo. Essa ordem ajuda a evitar investir primeiro em sistemas e bases de dados que não respondem a uma pergunta relevante.
+
+O capítulo também mostra como operacionalizar ideias que costumam ser vagas:
+
+- **Cultura:** valores e expectativas compartilhados; sua adequação depende do contexto e pode ser investigada comparando a cultura percebida com a desejada.
+- **Clima:** percepções e opiniões sobre o ambiente em determinado momento, que podem ser avaliadas por pesquisas sobre temas específicos, como inclusão ou inovação.
+- **Engajamento:** relação que combina comprometimento, entusiasmo e disposição para contribuir; é diferente de satisfação, que não necessariamente implica esforço adicional.
+
+Não há uma única forma universal de medir cultura, clima ou engajamento. As medidas escolhidas devem ser claras, confiáveis e válidas para a pergunta em questão. As respostas podem ser relacionadas a outros dados para testar hipóteses, preservando a confidencialidade e apresentando resultados de forma agregada.
+
+---
+
 ## Princípios-chave
 
 1. **Comece pelo problema, não pela ferramenta.**
@@ -324,22 +402,24 @@ O modelo também impede que o RH comece por uma lista aleatória de iniciativas,
 11. **Diagnostique capacidade, alinhamento, motivação e suporte antes de recomendar ações.**
 12. **Proteja a confidencialidade e a confiança no uso de dados de pessoas.**
 13. **Use métricas como instrumentos de decisão e acompanhamento, não como verdade absoluta.**
+14. **Acompanhe a jornada inteira, não apenas uma etapa isolada de RH.**
+15. **Avalie recrutamento por volume, eficiência, velocidade, custo, qualidade e experiência em conjunto.**
+16. **Formule modelos testáveis antes de investir em sistemas e colete apenas dados que ajudem a responder à pergunta.**
 
 ## Conclusão
 
-Até o capítulo 7, *People Analytics Para Leigos* constrói uma progressão prática:
+Até o capítulo 10, *People Analytics Para Leigos* constrói uma progressão prática:
 
-**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → ativação do desempenho**
+**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → jornada do funcionário → atração e ativação → modelos testáveis**
 
 A metodologia não busca simplesmente medir mais. Busca tornar o RH mais específico, baseado em evidências e conectado às prioridades da empresa.
 
 O maior diferencial não está em ter um painel mais sofisticado, mas em saber:
 
 - Qual problema precisa ser resolvido.
-- Quem precisa decidir.
-- Quais dados permitem observar o problema.
-- Qual segmento requer atenção.
-- Qual ação pode mudar o resultado.
-- Como medir se a ação produziu valor.
+- Como a estratégia e a jornada das pessoas se relacionam com esse problema.
+- Quais dados e modelos permitem testar uma explicação.
+- Qual etapa ou segmento requer atenção.
+- Qual ação pode mudar o resultado e como verificar seu efeito.
 
 Em síntese: **People Analytics começa com uma decisão importante sobre pessoas e termina em ações fundamentadas em dados que aumentam o desempenho da organização e a qualidade das escolhas de gestão.**

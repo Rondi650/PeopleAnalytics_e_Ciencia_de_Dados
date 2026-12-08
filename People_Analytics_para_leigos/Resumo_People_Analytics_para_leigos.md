@@ -16,7 +16,7 @@ Para o autor, uma boa prática de People Analytics combina **problema de negóci
 - A área não deve ser definida apenas como um conjunto de ferramentas, painéis ou modelos estatísticos.
 - O objetivo é atrair, ativar e reter pessoas talentosas, além de aprender continuamente com dados.
 - O método deve servir tanto à melhoria da eficiência operacional quanto à descoberta de novas percepções.
-- Até o capítulo 12, o livro percorre desde o problema comercial até a segmentação, o valor do funcionário, a jornada, o recrutamento, o abandono e o uso de pesquisas.
+- Até o capítulo 13, o livro percorre desde o problema comercial até a segmentação, o valor do funcionário, a jornada, o recrutamento, o abandono, as pesquisas e a priorização de ações.
 
 ---
 
@@ -462,6 +462,53 @@ Benchmarks externos podem ajudar, mas não devem se tornar metas automáticas. A
 
 ---
 
+#### Capítulo 13 - Priorizando o que focar
+
+Uma organização pode coletar centenas de métricas e respostas de pesquisas, mas não consegue agir com qualidade em tudo ao mesmo tempo. O desafio passa a ser transformar muitos dados em uma lista curta de prioridades. A **Análise da Principal Motivação (KDA, Key Driver Analysis)** ajuda a identificar quais fatores estão mais relacionados a um resultado importante para a empresa.
+
+O primeiro passo é definir o **KPI** que se deseja entender, prever ou influenciar, como intenção de ficar, engajamento, desempenho, satisfação do cliente ou vendas. O KPI escolhido muda a análise e a ordem das prioridades: os fatores associados à intenção de ficar podem ser diferentes daqueles ligados à eficiência de uma equipe.
+
+O capítulo distingue dois tipos de pesquisa:
+
+- **Pesquisa KPI:** mede continuamente um resultado já considerado importante, com poucas perguntas e aplicação recorrente. Os resultados podem ser acompanhados ao longo do tempo, comparados entre segmentos e relacionados a dados operacionais.
+- **Pesquisa KDA:** inclui itens exploratórios para descobrir quais fatores ajudam a explicar ou prever o KPI. Ela pode ter mais perguntas e ser aplicada com menor frequência; os itens pouco informativos podem ser retirados e substituídos em ciclos posteriores.
+
+**Como a KDA prioriza oportunidades**
+
+A análise combina duas informações para cada item:
+
+1. **Situação atual:** percentual de respostas favoráveis ou desfavoráveis.
+2. **Relação com o KPI:** força e direção da associação entre o item e o resultado escolhido.
+
+O cruzamento dessas dimensões permite distinguir:
+
+- **Pontos fracos importantes:** têm associação forte com o KPI, mas avaliações atuais desfavoráveis; são candidatos prioritários para investigação e ação.
+- **Pontos fortes importantes:** têm associação forte e avaliações favoráveis; vale preservá-los e aproveitá-los.
+- **Itens menos prioritários:** podem ter avaliações variadas, mas apresentam pouca relação observada com o KPI escolhido.
+
+Uma pontuação combinada pode ordenar os itens — no exemplo do livro, a correlação é multiplicada pela proporção desfavorável —, mas ela serve para classificação relativa, não como medida absoluta de impacto. A visualização em quadrantes facilita comunicar as prioridades. Os achados devem ser discutidos com as áreas responsáveis e convertidos em ações que possam ser avaliadas.
+
+**Correlação e interpretação**
+
+A correlação resume a associação entre duas variáveis. Seu coeficiente varia de -1 a +1: o sinal indica a direção da relação, e a distância de zero indica sua força linear. Gráficos de dispersão ajudam a inspecionar padrão, direção e possíveis pontos atípicos antes de interpretar o coeficiente.
+
+A correlação permite identificar associações úteis para formular hipóteses, mas **não demonstra causalidade**. Uma terceira variável pode influenciar as duas medidas; a relação também pode ser distorcida por faixas de dados restritas ou por padrões não lineares. Para afirmar que uma intervenção causa uma mudança, são necessários desenhos de pesquisa apropriados, como experimentos.
+
+O capítulo também aborda dados binários (por exemplo, ficou/saiu ou sim/não), cuja associação pode ser examinada com tabelas cruzadas e medidas de correlação adequadas. A ideia central é relacionar características e resultados usando dados observados, em vez de depender apenas de impressões.
+
+**Aprimorando a análise**
+
+Uma primeira KDA é um ponto de partida. Para melhorar análises futuras:
+
+- Remova perguntas redundantes que fornecem essencialmente a mesma informação.
+- Use a regressão múltipla para avaliar vários fatores simultaneamente e distinguir a contribuição relativa de cada um, considerando a sobreposição entre variáveis.
+- Observe indicadores como o ajuste do modelo e a significância estatística sem tratá-los como prova de causalidade.
+- Revise o modelo teórico, formule novos itens e teste-os em ciclos posteriores.
+
+O processo é iterativo: definir um KPI, reunir dados pertinentes, avaliar as relações entre os itens e o resultado, priorizar possíveis ações e verificar se elas alteram o KPI. Assim, a análise transforma um grande conjunto de respostas em um foco mais claro, sem confundir associação estatística com uma solução já comprovada.
+
+---
+
 ## Princípios-chave
 
 1. **Comece pelo problema, não pela ferramenta.**
@@ -485,12 +532,14 @@ Benchmarks externos podem ajudar, mas não devem se tornar metas automáticas. A
 19. **Conceitualize o que quer medir e teste os instrumentos antes de confiar em seus índices.**
 20. **Proteja a confidencialidade, explique o uso das respostas e aja sobre o feedback recebido.**
 21. **Use benchmarks com cautela e compare grupos realmente comparáveis.**
+22. **Escolha o KPI antes de priorizar fatores; a prioridade depende do resultado que se quer influenciar.**
+23. **Use associação para formular hipóteses, não como prova de causa e efeito.**
 
 ## Conclusão
 
-Até o capítulo 12, *People Analytics Para Leigos* constrói uma progressão prática:
+Até o capítulo 13, *People Analytics Para Leigos* constrói uma progressão prática:
 
-**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → jornada do funcionário → atração, ativação e abandono → modelos e pesquisas testáveis**
+**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → jornada do funcionário → atração, ativação e abandono → modelos e pesquisas → priorização orientada por KPI**
 
 A metodologia não busca simplesmente medir mais. Busca tornar o RH mais específico, baseado em evidências e conectado às prioridades da empresa.
 
@@ -500,6 +549,7 @@ O maior diferencial não está em ter um painel mais sofisticado, mas em saber:
 - Como a estratégia e a jornada das pessoas se relacionam com esse problema.
 - Quais dados e modelos permitem testar uma explicação.
 - Qual etapa ou segmento requer atenção.
+- Quais fatores estão mais associados ao resultado escolhido.
 - Como medir percepções sem confundi-las com fatos ou causas.
 - Qual ação pode mudar o resultado e como verificar seu efeito.
 

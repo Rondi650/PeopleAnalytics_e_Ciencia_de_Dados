@@ -16,7 +16,7 @@ Para o autor, uma boa prática de People Analytics combina **problema de negóci
 - A área não deve ser definida apenas como um conjunto de ferramentas, painéis ou modelos estatísticos.
 - O objetivo é atrair, ativar e reter pessoas talentosas, além de aprender continuamente com dados.
 - O método deve servir tanto à melhoria da eficiência operacional quanto à descoberta de novas percepções.
-- Até o capítulo 13, o livro percorre desde o problema comercial até a segmentação, o valor do funcionário, a jornada, o recrutamento, o abandono, as pesquisas e a priorização de ações.
+- Até o capítulo 15, o livro percorre desde o problema comercial até a segmentação, o valor do funcionário, a jornada, o recrutamento, o abandono, as pesquisas, a priorização de ações, a modelagem e as previsões.
 
 ---
 
@@ -509,6 +509,55 @@ O processo é iterativo: definir um KPI, reunir dados pertinentes, avaliar as re
 
 ---
 
+#### Capítulo 14 - Modelando dados do RH com regressão múltipla
+
+A **regressão múltipla** estima a relação entre um resultado (variável dependente, Y) e várias características ou fatores (variáveis independentes, X). Em People Analytics, isso permite estudar um resultado considerando vários fatores ao mesmo tempo — por exemplo, relacionar engajamento a percepções sobre o trabalho, a empresa e a liderança. Os coeficientes mostram a associação de cada fator com o resultado enquanto os demais fatores incluídos no modelo são considerados.
+
+**Como o modelo é construído e interpretado**
+
+1. Defina o resultado que deseja compreender ou prever e selecione fatores relevantes.
+2. Organize medidas quantitativas provenientes de pesquisas, sistemas de RH ou outras fontes adequadas.
+3. Execute a análise em uma ferramenta estatística e examine o ajuste geral do modelo e as contribuições dos fatores.
+4. Se o modelo for apropriado, use a equação estimada para obter previsões e comunicar os resultados.
+
+O capítulo apresenta indicadores comuns na saída da regressão:
+
+- **R²:** proporção da variação observada no resultado que o modelo explica nos dados analisados. O R² ajustado considera a quantidade de variáveis e ajuda a evitar que a inclusão de fatores pouco úteis pareça melhorar o modelo.
+- **Erro-padrão:** resume, nas unidades do resultado, a distância típica entre os valores observados e os estimados.
+- **Teste do modelo e coeficientes:** ajudam a avaliar se o conjunto de fatores e cada fator individual oferecem evidência estatística de associação. O coeficiente também informa a direção e a magnitude estimada da relação, considerando os outros fatores incluídos.
+
+Significância estatística não é o mesmo que importância prática, e um coeficiente não prova que o fator causa o resultado. A interpretação também depende de como as variáveis foram medidas e codificadas. A regressão pressupõe condições que precisam ser verificadas; se não forem atendidas, a saída pode induzir a conclusões equivocadas. O autor recomenda apoio especializado para escolher o método, conferir as suposições e interpretar os resultados.
+
+Quando o resultado tem apenas duas categorias — por exemplo, saiu ou ficou —, a **regressão logística binária** é mais apropriada do que a regressão linear comum. Ela estima probabilidades para as categorias usando um ou mais fatores. O capítulo demonstra seu uso para analisar saídas de funcionários, incluindo a comparação entre a categoria prevista e o resultado observado.
+
+---
+
+#### Capítulo 15 - Fazendo previsões melhores
+
+A análise preditiva usa observações passadas para estimar resultados futuros e apoiar decisões. No RH, pode ajudar a estimar saídas, necessidades de pessoal, desempenho ou recrutamento. Uma previsão é probabilística: indica o que tende a acontecer, não determina o que ocorrerá com certeza para uma pessoa específica.
+
+**Comece pelas taxas de referência e refine a estimativa**
+
+Uma previsão inicial pode usar a taxa geral da empresa, mas ela melhora quando se consideram referências mais próximas do caso: setor, período e segmentos de funcionários. O livro ilustra isso com o risco de saída, que varia conforme fatores como tempo de empresa, função, nível e localidade. Uma taxa média de grupo serve como referência, mas não descreve perfeitamente cada indivíduo.
+
+**Previsões com dados ao longo do tempo**
+
+Uma série temporal organiza medidas em períodos regulares — por exemplo, saídas mensais, trimestrais ou anuais — para identificar tendências e projetá-las adiante. O capítulo mostra como ajustar uma linha de tendência linear ou exponencial, mas ressalta que a forma precisa refletir o padrão dos dados. Com dados mais recentes recebendo maior peso, a suavização exponencial é outra alternativa apresentada.
+
+Para avaliar uma previsão temporal, o livro recomenda separar períodos mais antigos para construir o modelo e períodos posteriores para verificar seu desempenho. A diferença entre o previsto e o observado ajuda a quantificar o erro. Essa verificação é essencial: uma tendência que se ajusta bem aos dados passados pode falhar se as condições mudarem.
+
+Também é importante escolher a escala temporal adequada à decisão. Dados mensais podem oscilar bastante; dados anuais podem ocultar mudanças úteis ao planejamento trimestral. Tendência, sazonalidade e ruído podem se misturar, e fatores externos — como as condições do mercado de trabalho — podem alterar o padrão interno da empresa. Uma previsão deve considerar o horizonte e o contexto em que será usada.
+
+**Combinando características para prever saídas**
+
+A regressão múltipla pode combinar informações sobre os funcionários para estimar um resultado. Para prever um resultado binário, como saída ou permanência, o capítulo usa a regressão logística com dados de sistemas de RH e, em um exemplo, respostas de pesquisa coletadas antes de observar quem saiu. O modelo estima uma probabilidade para cada registro; um limite de classificação transforma essa probabilidade em uma previsão de categoria. Alterar o limite muda o equilíbrio entre os tipos de erro.
+
+Avalie separadamente o desempenho ao prever quem fica e quem sai. Uma taxa geral de acerto pode esconder falhas na categoria menos frequente, como as saídas quando a maioria permanece. O exemplo do livro combina dados simulados e ilustrativos; os percentuais de acerto apresentados não devem ser tomados como desempenho esperado em uma empresa real.
+
+Por fim, modelos precisam de dados confiáveis, fatores relevantes e validação em observações que não foram usadas apenas para ajustá-los. A utilidade de uma previsão está em apoiar uma decisão melhor e orientar ações; não em rotular pessoas ou tratar uma probabilidade como destino. Mesmo com várias variáveis, a previsão não demonstra causalidade: para saber se uma intervenção produz uma mudança, é preciso avaliar seu efeito com um desenho apropriado.
+
+---
+
 ## Princípios-chave
 
 1. **Comece pelo problema, não pela ferramenta.**
@@ -534,12 +583,17 @@ O processo é iterativo: definir um KPI, reunir dados pertinentes, avaliar as re
 21. **Use benchmarks com cautela e compare grupos realmente comparáveis.**
 22. **Escolha o KPI antes de priorizar fatores; a prioridade depende do resultado que se quer influenciar.**
 23. **Use associação para formular hipóteses, não como prova de causa e efeito.**
+24. **Use regressão múltipla para considerar vários fatores simultaneamente, verificando as suposições do método.**
+25. **Diferencie resultados contínuos de resultados binários ao escolher o tipo de regressão.**
+26. **Compare previsões com resultados observados em períodos ou dados de validação.**
+27. **Escolha a escala temporal e os segmentos de acordo com a decisão que precisa apoiar.**
+28. **Trate previsões como probabilidades sujeitas a erro, não como certezas sobre indivíduos.**
 
 ## Conclusão
 
-Até o capítulo 13, *People Analytics Para Leigos* constrói uma progressão prática:
+Até o capítulo 15, *People Analytics Para Leigos* constrói uma progressão prática:
 
-**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → jornada do funcionário → atração, ativação e abandono → modelos e pesquisas → priorização orientada por KPI**
+**problema comercial → caso comercial → abordagem do projeto → segmentação → diferenciação estratégica → valor do funcionário → jornada do funcionário → atração, ativação e abandono → modelos e pesquisas → priorização orientada por KPI → regressão → previsão e validação**
 
 A metodologia não busca simplesmente medir mais. Busca tornar o RH mais específico, baseado em evidências e conectado às prioridades da empresa.
 
@@ -551,6 +605,7 @@ O maior diferencial não está em ter um painel mais sofisticado, mas em saber:
 - Qual etapa ou segmento requer atenção.
 - Quais fatores estão mais associados ao resultado escolhido.
 - Como medir percepções sem confundi-las com fatos ou causas.
+- Como combinar fatores e avaliar se um modelo prevê resultados futuros com erro aceitável.
 - Qual ação pode mudar o resultado e como verificar seu efeito.
 
 Em síntese: **People Analytics começa com uma decisão importante sobre pessoas e termina em ações fundamentadas em dados que aumentam o desempenho da organização e a qualidade das escolhas de gestão.**
